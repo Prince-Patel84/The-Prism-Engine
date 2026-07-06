@@ -5,7 +5,7 @@
   [![Language](https://img.shields.io/badge/Language-C++17%20%7C%20Python%203.10-blue.svg)](#)
   [![Library](https://img.shields.io/badge/Library-Lightweight--Charts%20v3.8-orange.svg)](#)
   [![Status](https://img.shields.io/badge/Status-Beta-brightgreen.svg)](#)
-  [![Live Demo](https://img.shields.io/badge/Demo-Interactive%20Replay-ff69b4?style=for-the-badge&logo=google-chrome)](https://Prince-Patel84.github.io/The-Prism-Engine/replay.html)
+  [![Live Demo](https://img.shields.io/badge/Demo-Interactive%20Replay-ff69b4?style=for-the-badge&logo=google-chrome)](https://Prince-Patel84.github.io/The-Prism-Engine/index.html)
 
   <br />
 
